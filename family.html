@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Family — Ibrahim Family</title>
+  <style>
+    :root {
+      --bg: #f7f9fb;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #0ea5a4;
+      --shadow: 0 6px 18px rgba(16, 24, 40, 0.08);
+      --radius: 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      background: linear-gradient(180deg, #f3f8fb 0%, var(--bg) 100%);
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .page {
+      max-width: 1000px;
+      margin: 28px auto;
+      padding: 28px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .family-badge {
+      width: 72px;
+      height: 72px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #e6fffa, #cffafe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #065f61;
+      box-shadow: var(--shadow);
+      font-size: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.2px;
+    }
+
+    p.lead {
+      margin: 6px 0 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(16, 24, 40, 0.12);
+    }
+
+    .avatar {
+      width: 132px;
+      height: 132px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #eef2ff, #f8fafc);
+      display: block;
+      margin-bottom: 12px;
+      box-shadow: 0 8px 18px rgba(2, 6, 23, 0.06);
+    }
+
+    .avatar img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      font-weight: 700;
+      margin: 6px 0 4px 0;
+      font-size: 16px;
+    }
+
+    .role {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .details {
+      font-size: 13px;
+      color: #334155;
+      line-height: 1.4;
+      margin-top: 6px;
+    }
+
+    /* small footnote area for instructions */
+    .notes {
+      margin-top: 20px;
+      background: linear-gradient(180deg, #ffffff, #fbfdff);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--muted);
+      font-size: 13px;
+      box-shadow: var(--shadow);
+    }
+
+    .muted-strong {
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    @media (max-width:420px) {
+      .avatar {
+        width: 110px;
+        height: 110px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="family-badge">Ibrahim</div>
+      <div>
+        <h1>Ibrahim Family</h1>
+        <p class="lead">Five members — father is the head of the family. Below each photo there's a short detail.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- Father -->
+      <article class="card" id="father">
+        <figure class="avatar">
+          <!-- Replace src with your real image path: images/ibrahim.jpg -->
+          <img src="father1.jfif" alt="Ibrahim — Father, Head of Family"
+            onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400?text=Ibrahim';" />
+        </figure>
+        <div class="name">Ibrahim</div>
+        <div class="role">Head of Family</div>
+        <div class="details">Father (Head). Role: Family head and decision-maker. You can replace this short description
+          with any other family notes.</div>
+      </article>
+
+      <!-- Mother -->
+      <article class="card" id="mother">
+        <figure class="avatar">
+          <!-- Replace src with your real image path: images/sabiyakani.jpg -->
+          <img src="mother.jfif" alt="Sabiyakani — Mother"
+            onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400?text=Sabiyakani';" />
+        </figure>
+        <div class="name">Sabiyakani</div>
+        <div class="role">Mother</div>
+        <div class="details">Mother — loving and caring. Short note: family anchor and caretaker.</div>
+      </article>
+
+      <!-- Son 1: Ismail -->
+      <article class="card" id="ismail">
+        <figure class="avatar">
+          <!-- Replace src with your real image path: images/ismail.jpg -->
+          <img src="brother.jpg" alt="Ismail — Son, works in Kuwait camp"
+            onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400?text=Ismail';" />
+        </figure>
+        <div class="name">Ismail</div>
+        <div class="role">Son — Works in Kuwait (camp)</div>
+        <div class="details">Ismail works at a camp in Kuwait. Short: remote worker/expat — supports family from abroad.
+        </div>
+      </article>
+
+      <!-- Son 2: Ishak -->
+      <article class="card" id="ishak">
+        <figure class="avatar">
+          <!-- Replace src with your real image path: images/ishak.jpg -->
+          <img src="ishak.avif" alt="Ishak — Son, Imam"
+            onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400?text=Ishak';" />
+        </figure>
+        <div class="name">Ishak</div>
+        <div class="role">Son — Imam</div>
+        <div class="details">Ishak serves as an Imam. Short: religious leader and community guide.</div>
+      </article>
+
+      <!-- Son 3: Yakoob -->
+      <article class="card" id="yakoob">
+        <figure class="avatar">
+          <!-- Replace src with your real image path: images/yakoob.jpg -->
+          <img src="yak.jpeg" alt="Yakoob — Son, studied 12th"
+            onerror="this.onerror=null;this.src='https://via.placeholder.com/400x400?text=Yakoob';" />
+        </figure>
+        <div class="name">Yakoob</div>
+        <div class="role">Son — Studied 12th</div>
+        <div class="details">Yakoob has completed 12th grade. Short: student / preparing next steps (college or job).
+        </div>
+      </article>
+    </div>
+
+    <div class="notes">
+      <div><span class="muted-strong">How to add your real photos:</span></div>
+      <ol style="padding-left:18px; margin:8px 0 0 0;">
+        <li>Make a folder next to this file named <code>images</code>.</li>
+        <li>Save images with these names (or change the <code>src</code> attributes): <code>ibrahim.jpg</code>,
+          <code>sabiyakani.jpg</code>, <code>ismail.jpg</code>, <code>ishak.jpg</code>, <code>yakoob.jpg</code>.</li>
+        <li>If you want different file names, open this HTML and change the <code>src="images/NAME.jpg"</code> for that
+          card.</li>
+      </ol>
+      <div style="margin-top:8px;">Tip: use square/cropped photos for best look. If a photo is missing, a placeholder
+        image appears automatically.</div>
+    </div>
+  </div>
+</body>
+
+</html>
